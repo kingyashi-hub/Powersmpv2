@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "powersmpsmod",
+  "version": "0.6.0",
+  "name": "powersmpsmod",
+  "authors": ["KingYashi"],
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.kingyashi.powerascension.PowerAscension"],
+    "client": ["com.kingyashi.powerascension.PowerAscensionClient"]
+  },
+  "depends": { "fabricloader": ">=0.18.1", "minecraft": "1.21.11", "fabric-api": "*", "java": ">=21" }
+}
